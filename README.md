@@ -112,7 +112,7 @@ This repository hosts the **public website** (served by GitHub Pages) and the **
 - Something not working? Use **Report a problem** in the app's Help menu, then send the zip it makes to **jzsynccast (at) outlook (dot) com**.
 
 ## ☕ Enjoying JZ SyncCast?
-Still a human effort: one developer designs it, decides every detail and puts in the late nights. AI helps along the way (who isn't coding with AI these days? Maybe a few old-school programmers!), but it doesn't run the show (at least not yet! 🤖). If it earns a place in your home, [**support me on Ko-fi**](https://ko-fi.com/jimonnet). Coffee only, please: I need a clear head to keep this glitch-free. 😉 And if you'd rather not? I'll leave you alone. I won't disturb you.
+Still a human effort: one developer designs it, decides every detail and puts in the late nights. AI helps along the way (who isn't coding with AI these days? Maybe a few old-school programmers!), but it doesn't run the show (at least not yet! 🤖). If it earns a place in your home, [**support me on Ko-fi**](https://ko-fi.com/jimonnet). Coffee only, please: I need a clear head to keep this glitch-free. 😉 And if you'd rather not? I'll leave you alone. I won't disturb you. No pressure… but this copy will self-destruct in 5… 4… 3… 2… 1… 💥 Just kidding! 😄
 
 ## ⚖️ Disclaimer
 JZ SyncCast is provided "as is", with no warranty of any kind. It's a personal project by one developer. Only get it from the official sources above, scan downloads before running them, and keep Windows and your antivirus up to date.
