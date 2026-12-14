@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JZ SyncCast: Privacy policy</title>
+<!-- Host this page publicly (e.g. GitHub Pages) and put its URL in Partner Center, the Chrome Web Store,
+     Edge Add-ons and release-ids.json (privacyPolicyUrl). -->
+<style>
+  :root { color-scheme: light dark; --brand:#4a27c9; --muted:#6b6b7b; }
+  @media (prefers-color-scheme: dark) { :root { --muted:#9a9aab; } }
+  body { margin: 0; font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { color: var(--brand); margin-bottom: 4px; }
+  h2 { margin-top: 32px; font-size: 19px; }
+  .sub { color: var(--muted); margin-top: 0; }
+  .box { border: 1px solid #6d4bff55; border-radius: 12px; padding: 14px 18px; background: #6d4bff12; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="sub">JZ SyncCast for Windows and the JZ SyncCast browser extension · Last updated: December 13, 2026</p>
+
+<div class="box">
+  <b>The short version:</b> JZ SyncCast works entirely on your PC and your home network. It collects nothing about you,
+  has no account, no ads, no analytics and no tracking, and sends nothing to the developer or anyone else.
+</div>
+
+<h2>What the app does with your audio</h2>
+<ul>
+  <li>When <b>you</b> start a cast, the app sends the sound your PC plays (or the sound of the YouTube tab you cast) to the
+  Sonos speakers <b>you</b> picked, over your home network. It doesn't go to the internet.</li>
+  <li>For YouTube, the title, channel name and thumbnail address of the video you cast are sent to your own speaker, so the
+  Sonos app can show what's playing. Your speaker loads the thumbnail from YouTube.</li>
+</ul>
+
+<h2>The microphone (optional)</h2>
+<ul>
+  <li>Auto-sync can use your PC's microphone while you cast YouTube, to keep the sound on the picture. It is
+  <b>off until you say yes</b> in a prompt, and you can turn it off any time.</li>
+  <li>The sound is processed on your PC only, in memory, a few seconds at a time, and turned into a single timing number.
+  Then it is discarded. It is never saved, never sent anywhere, and never used for speech recognition or to identify anyone.</li>
+  <li>Windows shows its own "microphone in use" indicator while it listens, and you can block the app's microphone
+  access in Windows Settings &rsaquo; Privacy &rsaquo; Microphone.</li>
+</ul>
+
+<h2>Your network</h2>
+<ul>
+  <li>The app looks for Sonos speakers on your local network and runs a small local server that your speakers fetch the
+  sound from. Windows Firewall allows this on private networks only.</li>
+  <li>The browser extension talks only to the app on the same PC (the address 127.0.0.1) and reads only the YouTube tab you choose to cast.</li>
+</ul>
+
+<h2>What is stored on your PC</h2>
+<ul>
+  <li>Your settings (chosen speaker, sound and quality options, your microphone choice), in the app's own folder on your PC.
+  The extension stores its own few choices (last speaker, sync trim) in your browser.</li>
+  <li>A log file is written <b>only</b> if you turn on Debug mode (for troubleshooting). It stays on your PC.</li>
+  <li>Uninstalling the app removes its folder. Removing the extension removes its data.</li>
+</ul>
+
+<h2>Reporting a problem</h2>
+<p>"Report a problem" makes a zip file on your PC with the debug log and basic information (app and Windows version, your
+settings). Video titles, your Windows user name and your PC's name are removed. Nothing is sent automatically: you
+decide whether to email it to us. If you do, we use it only to fix the problem and delete it when we're done.</p>
+
+<h2>Tips (Ko-fi)</h2>
+<p>The "Support me on Ko-fi" link opens Ko-fi's website in your browser. Anything you do there is between you and Ko-fi,
+under <a href="https://ko-fi.com/home/privacy">Ko-fi's privacy policy</a>. Tipping unlocks nothing: the app is the same for everyone.</p>
+
+<h2>Children</h2>
+<p>JZ SyncCast collects no personal information from anyone, including children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.
+Questions: <a class="em" href="#" data-u="tsaccnyszj" data-d="moc.kooltuo" rel="nofollow">jzsynccast (at) outlook (dot) com</a>.</p>
+
+<p class="sub">JZ SyncCast is an independent app, not affiliated with Sonos, Inc. or Google LLC. Sonos is a trademark of
+Sonos, Inc.; YouTube is a trademark of Google LLC.</p>
+</main>
+<script>document.querySelectorAll('a.em').forEach(function(a){var r=function(x){return x.split('').reverse().join('')};var e=r(a.dataset.u)+'@'+r(a.dataset.d);a.textContent=e;a.addEventListener('click',function(ev){ev.preventDefault();location.href='mail'+'to:'+e;});});</script>
+</body>
+</html>
