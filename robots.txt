@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jimnet2005.github.io/jzsynccast/sitemap.xml
