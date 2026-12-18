@@ -19,7 +19,7 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4a27c9">
   <img alt="Free" src="https://img.shields.io/badge/price-free-16a34a">
   <img alt="No tracking" src="https://img.shields.io/badge/tracking-none-6d4bff">
-  <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-available-16a34a"> <img alt="Edge" src="https://img.shields.io/badge/Edge%20extension-available-16a34a"> <img alt="Chrome" src="https://img.shields.io/badge/Chrome%20extension-in%20review-f59e0b">
+  <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-available-16a34a"> <img alt="Edge" src="https://img.shields.io/badge/Edge%20extension-available-16a34a"> <img alt="Chrome" src="https://img.shields.io/badge/Chrome%20extension-available-16a34a">
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
 
 ## ⬇️ Get it
 
-There are two ways to get JZ SyncCast. **The official stores are the recommended way.** GitHub Releases offers a **direct download** of the app (and a preview of the Chrome extension while it's in review).
+There are two ways to get JZ SyncCast. **The official stores are the recommended way.** GitHub Releases offers a **direct download** of the app for people who'd rather not use the Microsoft Store.
 
 ### ✅ Recommended: the official stores
 Reviewed by Microsoft or Google, installed in one click, and **updated automatically**. No unblocking, SmartScreen or antivirus steps needed.
@@ -61,12 +61,12 @@ Reviewed by Microsoft or Google, installed in one click, and **updated automatic
 |---|---|---|
 | **JZ SyncCast for Windows** (the app) | [Microsoft Store](https://apps.microsoft.com/detail/9NBHSM53CBJ8) | 🎉 Available now |
 | **Browser extension for Edge** (YouTube lip sync) | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ojibkdfeocjgbphlnkpiphlbcjddkdhm) | 🎉 Available now |
-| **Browser extension for Chrome** (YouTube lip sync) | [Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb) | ⏳ In the approval queue: coming soon |
+| **Browser extension for Chrome** (YouTube lip sync) | [Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb) | 🎉 Available now |
 
 ### 🧪 Direct download: GitHub Releases
-Rather not use the Microsoft Store, or using Chrome and can't wait? The same app (and a preview of the Chrome extension) is in **[Releases](https://github.com/jimnet2005/jzsynccast/releases)**.
+Rather not use the Microsoft Store? The same app is in **[Releases](https://github.com/jimnet2005/jzsynccast/releases)**. For the browser extension, always use the Edge or Chrome store above.
 
-> 📋 **Please follow the [step-by-step Install guide](https://jimnet2005.github.io/jzsynccast/install.html)**. It covers downloading, unblocking the zip, Windows SmartScreen (*More info → Run anyway*), what to do if your antivirus blocks the app, and installing the Chrome extension preview in developer mode.
+> 📋 **Please follow the [step-by-step Install guide](https://jimnet2005.github.io/jzsynccast/install.html)**. It covers downloading, unblocking the zip, Windows SmartScreen (*More info → Run anyway*), what to do if your antivirus blocks the app, and adding the browser extension.
 >
 > ⚠️ Direct downloads aren't code-signed yet and don't update themselves. Use them at your own risk, and **scan them before running**. If you'd rather not, use the store versions above.
 
@@ -74,7 +74,7 @@ Rather not use the Microsoft Store, or using Chrome and can't wait? The same app
 | File | What it is |
 |---|---|
 | `JZ-SyncCast-1.0.0-windows-x64.zip` | The Windows app (direct download). **How to install: [Install guide](https://jimnet2005.github.io/jzsynccast/install.html)**. In short: unblock the zip, unzip it somewhere you keep apps, run **JZ SyncCast.exe**, *More info → Run anyway* if SmartScreen asks. Blocked with *"Windows cannot access the specified device, path, or file"*? See the guide's [antivirus step](https://jimnet2005.github.io/jzsynccast/install.html#antivirus). The SHA-256 is listed on the release. |
-| `jz-synccast-extension-0.4.1-developer.zip` | **Preview** of the browser extension for Chrome, in developer mode, until its store version is out (Edge users: get it from the Edge store). We recommend waiting for the store version. **How to install: [Chrome developer-mode steps](https://jimnet2005.github.io/jzsynccast/install.html#chrome-dev)**. Remove it before installing the store version. |
+| `jz-synccast-extension-0.4.1-developer.zip` | Old developer-mode preview of the browser extension, from before the store versions were out. **No longer needed:** install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb) or [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ojibkdfeocjgbphlnkpiphlbcjddkdhm) instead (they update themselves). If you installed the preview, remove it first. |
 | *Source code (zip / tar.gz)* | Added by GitHub to every release: a copy of **this website**, not the app. |
 
 ## 🏁 Up and running in three steps
