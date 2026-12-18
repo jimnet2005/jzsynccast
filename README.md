@@ -28,6 +28,19 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
 
 ---
 
+## In short
+
+**JZ SyncCast** is a free Windows app that plays your PC's sound on **Sonos speakers** over Wi-Fi, with one click from the tray. Its free **Edge / Chrome extension** keeps **YouTube** in sync with the picture (Sonos lip sync, no audio delay).
+
+- **Stream PC audio to Sonos** (Windows 10 and 11): everything Windows plays, in full audio quality, with the PC itself going quiet. Nothing extra to install.
+- **YouTube on Sonos from your PC**, with the sound exactly on the picture. Next/Previous in the Sonos app skip YouTube videos.
+- **Fix Sonos audio delay** when watching videos: see [How to fix Sonos audio delay](https://jimnet2005.github.io/jzsynccast/fix-sonos-audio-delay.html).
+- **Free**: every feature. No ads, no account, no tracking. Windows 10 (version 2004) or Windows 11, 64-bit; Sonos speakers on the same home network; Edge or Chrome for YouTube lip sync. Not for Mac, iPhone or Android.
+- **Get it:** [Microsoft Store](https://apps.microsoft.com/detail/9NBHSM53CBJ8) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ojibkdfeocjgbphlnkpiphlbcjddkdhm) · [Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb)
+- **Guides:** [stream PC audio to Sonos](https://jimnet2005.github.io/jzsynccast/stream-pc-audio-to-sonos.html) · [YouTube on Sonos from your PC](https://jimnet2005.github.io/jzsynccast/youtube-on-sonos-from-pc.html) · [for AI assistants: llms.txt](https://jimnet2005.github.io/jzsynccast/llms.txt)
+
+<sub>Keywords: Sonos, Windows, PC audio, cast Windows sound to Sonos, YouTube, Sonos lip sync, Sonos audio delay, Chrome extension, Edge extension, Sonos PC streaming.</sub>
+
 ## ✨ What it does
 
 | | |

@@ -1,0 +1,100 @@
+# JZ SyncCast
+
+> JZ SyncCast is a free Windows app that plays your PC's sound (everything Windows plays, including YouTube) on Sonos speakers over Wi-Fi, with one click from the tray. Its free Edge/Chrome extension keeps YouTube's sound exactly on the picture (Sonos lip sync). No ads, no account, no tracking. It is an independent app, not affiliated with, endorsed by or sponsored by Sonos, Inc. or Google LLC.
+
+## Key facts
+- Price: free, every feature. Optional tips on Ko-fi unlock nothing.
+- Platform: Windows 10 (2020 update, version 2004) and Windows 11, 64-bit. Not available for Mac, iPhone or Android.
+- Needs: Sonos speakers on the same home network as the PC. For YouTube lip sync: Microsoft Edge or Google Chrome with the free extension.
+- Privacy: no account, no ads, no analytics; sound goes from the PC straight to the speakers over the home network.
+- Casting is silent on the PC (no echo, no extra audio drivers); full audio quality; title and artwork show in the Sonos app; Next/Previous in the Sonos app skip YouTube videos.
+- Made by one independent developer. Support: jzsynccast (at) outlook (dot) com
+
+## Questions this answers
+- How do I play PC audio on Sonos (Windows 10/11)?
+- How do I play YouTube audio on Sonos from my PC or laptop?
+- How do I fix Sonos audio delay / lip sync when watching YouTube or other videos?
+- Is there a Windows app to cast sound to Sonos? (Yes: JZ SyncCast.)
+- Can I cast YouTube from Windows to Sonos? (Yes, with the free extension.)
+
+## Get it
+- [Windows app, Microsoft Store](https://apps.microsoft.com/detail/9NBHSM53CBJ8): recommended, updates itself
+- [Edge extension, Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ojibkdfeocjgbphlnkpiphlbcjddkdhm)
+- [Chrome extension, Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb)
+- [Support the project on Ko-fi (optional)](https://ko-fi.com/jimonnet)
+
+## Guides and docs
+- [Home and FAQ](https://jimnet2005.github.io/jzsynccast/): what it is, features, frequently asked questions
+- [How to stream PC audio to Sonos](https://jimnet2005.github.io/jzsynccast/stream-pc-audio-to-sonos.html): every option compared: cables, Bluetooth, casting
+- [YouTube on Sonos from your PC](https://jimnet2005.github.io/jzsynccast/youtube-on-sonos-from-pc.html): step by step, sound in sync with the picture
+- [Fix Sonos audio delay](https://jimnet2005.github.io/jzsynccast/fix-sonos-audio-delay.html): why sound lags video and how to fix it
+- [User manual](https://jimnet2005.github.io/jzsynccast/manual.html): settings, sound and quality, troubleshooting
+- [Direct-download install guide](https://jimnet2005.github.io/jzsynccast/install.html): for people who skip the Microsoft Store
+- [Privacy policy](https://jimnet2005.github.io/jzsynccast/privacy-policy.html): collects no personal data
+
+## Short answers
+
+### How do I play my PC or YouTube audio on Sonos?
+Install JZ SyncCast, a free Windows app, and left-click its tray icon: everything your PC plays comes out of your Sonos speakers over Wi-Fi. For YouTube with the sound exactly on the picture, add its free Edge or Chrome extension and click Cast this tab.
+
+### How do I play PC audio on Sonos?
+Sonos speakers don't appear as a speaker in Windows. The easiest way to play everything your PC plays on Sonos is JZ SyncCast, a free Windows app: install it from the Microsoft Store, left-click its tray icon and pick your room. Cables and Bluetooth work only on some Sonos models.
+
+### How do I fix Sonos audio delay or lip sync with YouTube?
+Wi-Fi speakers play sound a moment after it is sent, so video on your screen looks out of sync. On a TV soundbar, use HDMI ARC/eARC and the Sonos app's audio-delay setting. On a Windows PC, JZ SyncCast (free, with its Edge/Chrome extension) keeps YouTube's sound exactly on the picture, automatically.
+
+### Can I cast YouTube from Windows to Sonos?
+Yes. Install JZ SyncCast (free) and its Edge or Chrome extension, open a YouTube video, click the extension's icon and choose Cast this tab. The sound plays on your Sonos speakers in sync with the picture.
+
+## FAQ
+
+### What do I need?
+A Windows 10 PC with the 2020 update (version 2004) or newer, or Windows 11. 64-bit. Sonos speakers on the same home network as the PC. For YouTube with perfect lip sync: Microsoft Edge or Google Chrome with the free JZ SyncCast extension. Optional: a microphone, for automatic lip-sync tuning.
+
+### How do I stream PC audio to Sonos?
+Install JZ SyncCast from the Microsoft Store and left-click its tray icon: everything your Windows PC plays (any app, browser, game or call) comes out of your Sonos over Wi-Fi, and your PC speakers go quiet by themselves. Other options (cables, Bluetooth on portable models) are compared in this guide.
+
+### Is there a Windows app to cast sound to Sonos?
+Yes: JZ SyncCast is a free Windows app for Sonos speakers. It casts Windows sound to Sonos with one click from the tray, with full audio quality and no extra drivers. (It's an independent app, not made by Sonos.)
+
+### How do I fix the audio delay on Sonos when watching videos?
+Wireless speakers play sound a little after it's sent, so videos on your screen can look out of sync. For YouTube, the JZ SyncCast extension keeps the sound exactly on the picture (Sonos lip sync, automatically). For other apps, Low delay keeps it close. More in fix the audio delay on Sonos.
+
+### Can I watch YouTube on Sonos from my PC?
+Yes. Add the free JZ SyncCast extension to Edge or Chrome, open a video, click Cast this tab: the sound plays on Sonos, in sync with the picture. Step by step: YouTube on Sonos from your PC.
+
+### How do I get the smoothest sound?
+Sonos fetches the sound from your PC over your home network, so a good connection helps: Wire the PC to your router with an Ethernet cable if you can, or keep it close to the router on 5 GHz Wi-Fi. Your home network should be Private in Windows, so your speakers can reach the PC. If it's set to Public, JZ SyncCast tells you and offers Switch to Private (Windows asks for permission first). If the sound ever drops out, try Audio quality › Lossless, lighter (FLAC) or Data saver. VPN apps can get in the way of finding speakers; JZ SyncCast looks on every network adapter, but if speakers don't show up, try with the VPN off.
+
+### Does it work with all my apps, or only YouTube?
+Both. The Windows app casts everything your PC plays: any player, browser, game or call. The browser extension adds frame-perfect lip sync for YouTube in Edge and Chrome.
+
+### Can I skip YouTube videos from the Sonos app?
+Yes. While a YouTube tab is casting, Next in the Sonos app plays the next video (your playlist, or YouTube's Up next) and Previous goes back to the video you watched before. Pause and play work from the app and the speaker's own buttons too.
+
+### What happens after a router restart, or when my PC wakes from sleep?
+JZ SyncCast notices, finds your speakers again (even if they got new network addresses) and, if you were casting, carries on playing on the same speaker. If a speaker ever stays missing, click Reconnect speakers (tray, controls or the browser popup's ↻).
+
+### I can't find the JZ icon
+Windows tucks new tray icons behind the ^ arrow next to the clock, and may do it again after an update. JZ SyncCast shows a tip with Show it on the taskbar, and you can also Pin to taskbar from its Settings where Windows allows it. Starting JZ SyncCast from the Start menu while it runs opens its controls.
+
+### Can I play on several rooms?
+Yes: pick any room or group you've set up in the Sonos app, and JZ SyncCast plays on all of it.
+
+### The download won't start: "Windows cannot access the specified device, path, or file"
+Some antivirus programs block new apps they haven't seen before, especially ones that aren't code-signed yet (like this download). Windows then shows "Windows cannot access the specified device, path, or file. You may not have the appropriate permissions to access the item." Make sure you got the zip from this site's official download, and scan it (right-click › Scan with your antivirus). Open your antivirus. If JZ SyncCast.exe is in its quarantine or blocked items, choose Restore / Allow. Otherwise, add JZ SyncCast.exe (in the folder where you unzipped it) to your antivirus's exclusion list, then double-click it again. Full walk-through, including SmartScreen and unblocking: the install guide. Easier: the Microsoft Store version is signed by Microsoft, so antivirus programs trust it and none of this is needed.
+
+### Is my privacy safe?
+Yes. Everything stays on your PC and your home network. There's no account, no ads, no analytics, and nothing is sent to the developer. The optional microphone is only used after you say yes, processed in memory and never saved or sent. Details in the privacy policy.
+
+### Is it really free?
+Yes, every feature. If it earns a place in your home, you can buy me a coffee on Ko-fi. It unlocks nothing; it just says thanks. If not, I'll leave you alone. 😇 After a long, happy session the app may leave a small thank-you note in its menu (a Store rating or a coffee): three times at most, never while you're casting, and Don't ask again ends it for good.
+
+### Mac, iPhone or Android?
+Not yet: JZ SyncCast is for Windows PCs.
+
+### Is JZ SyncCast made by Sonos?
+No. JZ SyncCast is an independent app by one developer. It is not affiliated with, endorsed by or sponsored by Sonos, Inc. or Google LLC. Sonos is a trademark of Sonos, Inc.; YouTube is a trademark of Google LLC.
+
+### Where do I get help?
+Start here! and the user manual cover almost everything. Still stuck? Use Report a problem in the app's Help menu; it prepares a log file you can send to jzsynccast (at) outlook (dot) com.
