@@ -7,7 +7,7 @@
 - Platform: Windows 10 (2020 update, version 2004) and Windows 11, 64-bit. Not available for Mac, iPhone or Android.
 - Needs: Sonos speakers on the same home network as the PC. For YouTube lip sync: Microsoft Edge or Google Chrome with the free extension.
 - Privacy: no account, no ads, no analytics; sound goes from the PC straight to the speakers over the home network.
-- Casting is silent on the PC (no echo, no extra audio drivers); full audio quality; title and artwork show in the Sonos app; Next/Previous in the Sonos app skip YouTube videos.
+- Casting is silent on the PC (no echo, no extra audio drivers); full audio quality; title and artwork show in the Sonos app; the Sonos mobile app works as a YouTube remote (volume, pause/play, next/previous video).
 - Made by one independent developer. Support: jzsynccast (at) outlook (dot) com
 
 ## Questions this answers
@@ -70,7 +70,7 @@ Sonos fetches the sound from your PC over your home network, so a good connectio
 Both. The Windows app casts everything your PC plays: any player, browser, game or call. The browser extension adds frame-perfect lip sync for YouTube in Edge and Chrome.
 
 ### Can I skip YouTube videos from the Sonos app?
-Yes. While a YouTube tab is casting, Next in the Sonos app plays the next video (your playlist, or YouTube's Up next) and Previous goes back to the video you watched before. Pause and play work from the app and the speaker's own buttons too.
+Yes. While a YouTube tab is casting, Next in the Sonos app plays the next video (your playlist, or YouTube's Up next) and Previous goes back to the video you watched before. Pause, play and volume work from the app and the speaker's own buttons too, so your phone works like a remote control for YouTube.
 
 ### What happens after a router restart, or when my PC wakes from sleep?
 JZ SyncCast notices, finds your speakers again (even if they got new network addresses) and, if you were casting, carries on playing on the same speaker. If a speaker ever stays missing, click Reconnect speakers (tray, controls or the browser popup's ↻).
