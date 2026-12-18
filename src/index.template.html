@@ -222,13 +222,15 @@
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-art"/></svg></span>
       <h3>Now playing in the Sonos app</h3><p>The video's title and artwork show up in the Sonos app, just like your favourite music service.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-sonos"/></svg></span>
-      <h3>Your speaker's buttons just work</h3><p>Pause and play the video from the Sonos app or the speaker itself. Volume, mute and a sleep timer, right in the app.</p></div>
+      <h3>Your speaker's buttons just work</h3><p>Pause and play the video from the Sonos app or the speaker itself, and skip to the next or previous YouTube video with the Sonos app's Next and Previous. Volume, mute and a sleep timer, right in the app.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-note"/></svg></span>
       <h3>Picks up where Sonos left off</h3><p>Stop casting and your Sonos goes back to what it was playing before. Pick something else in the Sonos app and your PC sound comes back by itself.</p></div>
+    <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-reconnect"/></svg></span>
+      <h3>Never stuck after a router restart</h3><p>Router restarted, PC woke from sleep, new Wi-Fi? It finds your speakers again and carries on playing by itself. One click on Reconnect speakers if you ever need it.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-rocket"/></svg></span>
-      <h3>Ready when you are</h3><p>Starts with Windows and waits quietly in the tray (switch it off any time). The network permission is set up automatically.</p></div>
+      <h3>Ready when you are</h3><p>Starts with Windows and waits in the tray (switch it off any time), with a modern menu that follows your dark or light theme. It helps keep its icon in sight, or pin it to the taskbar.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-shield"/></svg></span>
-      <h3>No admin prompts</h3><p>From the Microsoft Store it installs cleanly, updates itself and never asks for administrator rights.</p></div>
+      <h3>Set up for you</h3><p>From the Microsoft Store it installs cleanly and updates itself. The network permission is handled automatically, and if Windows treats your home network as Public, it offers to fix that in one click.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-privacy"/></svg></span>
       <h3>Private and local</h3><p>Sound goes straight to your speakers over your home network, never through the cloud. No account, no tracking. The microphone is optional and only with your OK.</p></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-trouble"/></svg></span>
@@ -272,7 +274,8 @@
     <tr><td>A quiet PC while Sonos plays</td><td class="them">Often needs a virtual audio driver</td><td class="us">Built in, nothing extra to install</td></tr>
     <tr><td>Browser and Windows apps</td><td class="them">Usually one or the other</td><td class="us">Both, with one speaker list and one set of settings</td></tr>
     <tr><td>Audio quality</td><td class="them">Often compressed to save data</td><td class="us">Lossless by default, lighter modes if your Wi-Fi needs them</td></tr>
-    <tr><td>Feels like part of Sonos</td><td class="them">Varies</td><td class="us">Title and artwork in the Sonos app, speaker buttons pause and play</td></tr>
+    <tr><td>Feels like part of Sonos</td><td class="them">Varies</td><td class="us">Title and artwork in the Sonos app; pause, play and even next/previous video from Sonos</td></tr>
+    <tr><td>After a router restart or sleep</td><td class="them">Often stuck until you restart things by hand</td><td class="us">Finds your speakers again and carries on by itself</td></tr>
     <tr><td>Setup</td><td class="them">Firewall and settings by hand</td><td class="us">Network permission and Start with Windows handled for you</td></tr>
     <tr><td>Price</td><td class="them">Subscriptions or one-time fees are common</td><td class="us">Free, no ads, no account</td></tr>
   </table>
@@ -312,12 +315,18 @@
     <p>Sonos fetches the sound from your PC over your home network, so a good connection helps:</p>
     <ul>
       <li><b>Wire the PC</b> to your router with an Ethernet cable if you can, or keep it close to the router on 5 GHz Wi-Fi.</li>
-      <li>Set your home network to <b>Private</b> in Windows (Settings › Network &amp; internet), so your speakers can reach the PC.</li>
+      <li>Your home network should be <b>Private</b> in Windows, so your speakers can reach the PC. If it's set to Public, JZ SyncCast tells you and offers <b>Switch to Private</b> (Windows asks for permission first).</li>
       <li>If the sound ever drops out, try <b>Audio quality › Lossless, lighter (FLAC)</b> or <b>Data saver</b>.</li>
       <li>VPN apps can get in the way of finding speakers; JZ SyncCast looks on every network adapter, but if speakers don't show up, try with the VPN off.</li>
     </ul></div></details>
   <details><summary>Does it work with all my apps, or only YouTube?</summary><div>
     <p>Both. The Windows app casts everything your PC plays: any player, browser, game or call. The browser extension adds frame-perfect lip sync for YouTube in Edge and Chrome.</p></div></details>
+  <details><summary>Can I skip YouTube videos from the Sonos app?</summary><div>
+    <p>Yes. While a YouTube tab is casting, <b>Next</b> in the Sonos app plays the next video (your playlist, or YouTube's Up next) and <b>Previous</b> goes back to the video you watched before. Pause and play work from the app and the speaker's own buttons too.</p></div></details>
+  <details><summary>What happens after a router restart, or when my PC wakes from sleep?</summary><div>
+    <p>JZ SyncCast notices, finds your speakers again (even if they got new network addresses) and, if you were casting, carries on playing on the same speaker. If a speaker ever stays missing, click <b>Reconnect speakers</b> (tray, controls or the browser popup's ↻).</p></div></details>
+  <details><summary>I can't find the JZ icon</summary><div>
+    <p>Windows tucks new tray icons behind the <b>^</b> arrow next to the clock, and may do it again after an update. JZ SyncCast shows a tip with <b>Show it on the taskbar</b>, and you can also <b>Pin to taskbar</b> from its Settings where Windows allows it. Starting JZ SyncCast from the Start menu while it runs opens its controls.</p></div></details>
   <details><summary>Can I play on several rooms?</summary><div>
     <p>Yes: pick any room or group you've set up in the Sonos app, and JZ SyncCast plays on all of it.</p></div></details>
   <details id="faq-antivirus"><summary>The download won't start: "Windows cannot access the specified device, path, or file"</summary><div>
@@ -332,7 +341,7 @@
   <details><summary>Is my privacy safe?</summary><div>
     <p>Yes. Everything stays on your PC and your home network. There's no account, no ads, no analytics, and nothing is sent to the developer. The optional microphone is only used after you say yes, processed in memory and never saved or sent. Details in the <a href="privacy-policy.html">privacy policy</a>.</p></div></details>
   <details><summary>Is it really free?</summary><div>
-    <p>Yes, every feature. If it earns a place in your home, you can buy me a coffee on Ko-fi. It unlocks nothing; it just says thanks. If not, I'll leave you alone. 😇</p></div></details>
+    <p>Yes, every feature. If it earns a place in your home, you can buy me a coffee on Ko-fi. It unlocks nothing; it just says thanks. If not, I'll leave you alone. 😇 After a long, happy session the app may leave a small thank-you note in its menu (a Store rating or a coffee): three times at most, never while you're casting, and <b>Don't ask again</b> ends it for good.</p></div></details>
   <details><summary>Mac, iPhone or Android?</summary><div>
     <p>Not yet: JZ SyncCast is for Windows PCs.</p></div></details>
   <details><summary>Is JZ SyncCast made by Sonos?</summary><div>

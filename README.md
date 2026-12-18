@@ -37,7 +37,8 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
 | 🔇 **Silent casting, nothing to install** | Your PC goes quiet while Sonos plays. No echo, no extra audio drivers. |
 | 💎 **100% of your audio quality** | Lossless by default, plus lossless-lighter (FLAC) and a data saver for weak Wi-Fi. |
 | 🎚️ **Sound your way** | Flat, Bass boost, Dialogue and Night presets, Bass/Treble, Loudness and ✨ Smart EQ. |
-| 🔊 **Feels native to Sonos** | Title and artwork in the Sonos app; the speaker's own buttons pause and play the video; your Sonos resumes what it was playing when you stop. |
+| 🔊 **Feels native to Sonos** | Title and artwork in the Sonos app; pause, play and skip to the next or previous YouTube video from the Sonos app; your Sonos resumes what it was playing when you stop. |
+| 🔄 **Never stuck** | After a router restart, sleep or a Wi-Fi change it finds your speakers again and carries on by itself. |
 | 🚀 **Ready when you are** | Starts with Windows, waits quietly in the tray, and sets up its network permission for you. |
 | 🔒 **Private and local** | Sound goes straight to your speakers over your home network. No account, no ads, no analytics. |
 | ❤️ **Free. Really.** | If it earns its place, you can buy me a coffee. If not, I'll leave you alone. 😇 |
