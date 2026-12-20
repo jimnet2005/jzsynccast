@@ -7,7 +7,7 @@
 - Platform: Windows 10 (2020 update, version 2004) and Windows 11, 64-bit. Not available for Mac, iPhone or Android.
 - Needs: Sonos speakers on the same home network as the PC. For YouTube lip sync: Microsoft Edge or Google Chrome with the free extension.
 - Privacy: no account, no ads, no analytics; sound goes from the PC straight to the speakers over the home network.
-- Casting is silent on the PC (no echo, no extra audio drivers); full audio quality; title and artwork show in the Sonos app; the Sonos mobile app works as a YouTube remote (volume, pause/play, next/previous video).
+- Casting is silent on the PC (no echo, no extra audio drivers); full audio quality; title and artwork show in the Sonos app; the Sonos mobile app works as a YouTube remote (volume, pause/play, next/previous video); while casting Windows audio its Next/Previous and Pause control the music app on the PC (Spotify, Media Player and more); ⏮/⏭ buttons in the tray, controls and browser popup.
 - Made by one independent developer. Support: jzsynccast (at) outlook (dot) com
 
 ## Questions this answers

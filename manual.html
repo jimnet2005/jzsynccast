@@ -237,7 +237,7 @@
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-sync"/></svg></span><div><h4>Perfect lip sync</h4><p>Watch the video on your screen while Sonos plays — matched to the frame, not seconds behind.</p></div></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-mute"/></svg></span><div><h4>Silent in one click</h4><p>Nothing to install: your PC goes quiet, Sonos plays, no echo.</p></div></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-app"/></svg></span><div><h4>Your whole PC — or just YouTube</h4><p>Every app with one click; YouTube with frame-perfect timing.</p></div></div>
-    <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-sonos"/></svg></span><div><h4>Feels native to Sonos</h4><p>Title and artwork show in the Sonos app; its buttons pause, play and even skip to the next or previous video.</p></div></div>
+    <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-sonos"/></svg></span><div><h4>Feels native to Sonos</h4><p>Title and artwork show in the Sonos app; its buttons pause, play and even skip to the next or previous video or song.</p></div></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-target"/></svg></span><div><h4>Stays in sync — and connected — by itself</h4><p>Our secret recipe keeps the sound locked to the picture, and the app finds your speakers again after a router restart or sleep.</p></div></div>
     <div class="feat"><span class="secbadge"><svg viewBox="0 0 24 24"><use href="#ic-privacy"/></svg></span><div><h4>Private &amp; local</h4><p>Sound goes straight to your speakers over Wi-Fi, never through the cloud.</p></div></div>
   </div>
@@ -325,7 +325,7 @@
       <li><b>Cast Windows audio to …</b> (green ▷) / <b>Stop casting Windows audio</b> (red ■): the same as left-click.</li>
       <li>The <b>status line</b> under it says what's happening right now, with a coloured dot: <b>green</b> casting (Windows audio or a YouTube tab), <b>grey</b> not casting, <b>amber</b> something needs a look. Click it to open the controls, or the fix when there is one. <b>Start here!</b> comes next.</li>
       <li><b>Cast</b>: <b>Speaker</b> (the Sonos room or group to play on, and <b>Reconnect speakers</b>) and <b>Play through</b> (where the app picks up the sound: <b>Built-in</b> is recommended; see section 4).</li>
-      <li><b>Sound</b>: <b>Volume</b>, <b>Sound</b> (EQ presets, Smart EQ, Loudness), <b>Audio quality</b> (with <b>Low delay</b>) and <b>Sonos</b> (<b>Sleep timer</b>, <b>Resume Sonos when I stop</b>). Check marks show the speaker's current sound and the running sleep timer, even when you changed them in the popup or the controls. Volume and Sound work while casting.</li>
+      <li><b>Sound</b>: <b>⏮ Previous</b> / <b>⏭ Next</b> (the previous or next song while casting Windows audio, or video while casting YouTube), <b>Volume</b>, <b>Sound</b> (EQ presets, Smart EQ, Loudness), <b>Audio quality</b> (with <b>Low delay</b>) and <b>Sonos</b> (<b>Sleep timer</b>, <b>Resume Sonos when I stop</b>). Check marks show the speaker's current sound and the running sleep timer, even when you changed them in the popup or the controls. Volume and Sound work while casting.</li>
       <li><b>Settings and help</b>: <b>Open controls…</b>; <b>Settings</b> (<b>Start with Windows</b>, <b>Pin to taskbar…</b> where Windows allows it, <b>Allow on network (firewall)…</b> when installed without the Store, <b>Debug mode — for troubleshooting</b>, <b>Reset to defaults</b>); <b>Help</b> (<b>Start here!</b>, <b>User manual</b>, <b>Report a problem…</b>, <b>Support me on Ko-fi ☕</b>, and the app's <b>Version</b>); and <b>Quit</b>. Until the browser extension is connected, <b>Get the browser extension</b> sits right under <b>Start here!</b>.</li>
     </ul>
   </li>
@@ -335,7 +335,7 @@
 <div class="card">
   <h3>The control window</h3>
   <p><b>Open controls…</b> in the tray menu (or the sliders button in the browser popup) opens a full dashboard with the same options, names and order as the tray
-  menu, plus real sliders: <b>Cast</b> (speaker with ↻ Reconnect, Play through, the cast button), <b>Volume</b>, <b>Sound</b> (presets,
+  menu, plus real sliders: <b>Cast</b> (speaker with ↻ Reconnect, Play through, the cast button), <b>Volume</b> (with ⏮ / ⏭ while casting), <b>Sound</b> (presets,
   bass, treble, Smart EQ, loudness), <b>Audio quality</b> and <b>Low delay</b>, <b>Lip sync</b> for YouTube (auto-sync,
   trim), <b>Sonos</b> (sleep timer, resume), <b>Settings</b> (Allow on network, Pin to taskbar, Debug mode, Reset to defaults) and
   <b>Help</b> (Start here!, User manual, Report a problem). The footer shows the versions of the app and the browser extension.
@@ -449,10 +449,15 @@ Turn it off to change outputs yourself (taskbar volume icon).</p>
   <li><b>Speaker</b> list with ↻ <b>Reconnect speakers</b>. Your last speakers show instantly, then the list refreshes.</li>
   <li><b>The big button</b>: <i>Cast this tab</i>, <i>Stop casting</i>, or <i>Cast this tab instead</i> when something else is casting.</li>
   <li><b>Status line</b>, e.g. "Casting to Office · in sync".</li>
-  <li><b>Volume</b> slider with <b>− / +</b> for single steps (also works while the tray casts Windows audio). The <b>sliders button</b> at
-  the end of the row opens the app's full controls (Audio quality, Debug mode, help and more) whenever the app is running.</li>
+  <li><b>⏮ / ⏭</b> on each side of the big button while casting: the previous or next video of the casting tab, or the previous or next song of the app
+  playing Windows audio (Spotify, Media Player…).</li>
+  <li><b>Volume</b>: a full-width slider for fine tuning, with <b>Mute</b> and <b>− / +</b> for single steps on the line above it
+  (also works while the tray casts Windows audio). The <b>sliders button</b> at the top right opens the app's full controls
+  (Audio quality, Debug mode, help and more) whenever the app is running.</li>
   <li>Folding rows, each showing a summary: <b>Sound</b>, <b>Lip sync</b>, <b>Sonos</b>, <b>Details</b>. They remember whether you left them open.
-  <b>Details</b> has <b>Report a problem…</b> and the versions of the extension and the app.</li>
+  <b>Details</b> has a <b>delay check</b> while casting (Windows audio: how long after your PC Sonos plays the sound; YouTube:
+  the sound against the picture, and the speaker's own delay that JZ SyncCast makes up for), <b>Report a problem…</b> and the
+  versions of the extension and the app.</li>
   <li>Short boxes appear only when they matter: the app isn't running (<b>Start JZ SyncCast</b>), it can't reach your speakers
   (<b>Reconnect speakers</b>), your network is set to <b>Public</b> (section 11), the JZ icon is hidden (section 3), the thank-you note,
   or an update note.</li>
@@ -532,7 +537,11 @@ and every beat lands on time. How? That's <b>our secret recipe</b> 🤫 &mdash; 
   YouTube's Up next). <b>Previous</b> goes back to the video you watched before in that tab (or the playlist's previous one).
   To make the buttons work, three entries sit at the end of the speaker's queue while you cast: <i>⏮ Previous video</i>, your video and
   <i>⏭ Next video</i>. They're removed when you stop; the rest of your Sonos queue is never touched. Picking another song from
-  your queue simply ends the cast. (Casting Windows audio doesn't offer Next/Previous.)</li>
+  your queue simply ends the cast.</li>
+  <li><b>Next / Previous from the Sonos app</b> (Windows audio): they skip songs in the app playing on your PC (Spotify, the
+  Media Player, a browser tab with media controls…), just like your keyboard's media keys. The queue shows
+  <i>⏮ Previous track</i> and <i>⏭ Next track</i> around the stream. <b>Pause</b> in the Sonos app pauses that app too, and
+  <b>Play</b> resumes it. An app without media controls just keeps playing.</li>
   <li><b>Hand-off</b>: choosing something else in the Sonos app ends the cast and gives the sound back to the PC.</li>
   <li><b>Volume sync</b>: changes on the speaker or in the Sonos app show up in the popup.</li>
   <li><b>Sleep timer</b> (popup &rarr; Sonos, or tray &rarr; Sonos): 15 minutes to 2 hours; when it ends, the video pauses too.</li>
@@ -623,7 +632,8 @@ While it's listening, the popup and tray show a 🎙 note and Windows shows its 
   <tr><td>After a router restart, sleep or a Wi-Fi change</td><td>Nothing to do: the app finds your speakers again and carries on by itself within a few seconds. Still nothing? <b>Reconnect speakers</b>; if that doesn't help, unplug the speaker for 10 seconds, plug it back in, wait a minute and try again.</td></tr>
   <tr><td>"Slow speaker Wi-Fi: switched to Data saver for now"</td><td>The speaker's Wi-Fi couldn't keep up (common for a while after a router restart). The app picked a lighter stream for now and tries full quality again later. If it keeps happening, see <a href="#limits">&sect;11</a>, or unplug the speaker for 10 seconds.</td></tr>
   <tr><td>Can't find the JZ icon</td><td>Click the <b>^</b> arrow next to the clock. To keep it in sight, use the tip in the controls or popup, or Settings &rarr; Taskbar &rarr; <b>Other system tray icons &rarr; JZ SyncCast: On</b> (see <a href="#app">&sect;3</a>). Starting JZ SyncCast from the Start menu while it runs opens the controls.</td></tr>
-  <tr><td>Next / Previous in the Sonos app greyed out</td><td>They work while casting a <b>YouTube</b> tab with the extension, not with Windows audio. Stop and cast the tab again if they stay grey.</td></tr>
+  <tr><td>Next / Previous in the Sonos app greyed out</td><td>They work while casting a <b>YouTube</b> tab with the extension or <b>Windows audio</b>. Update the extension if they stay grey for YouTube, or stop and cast again.</td></tr>
+  <tr><td>⏮ / ⏭ do nothing with Windows audio</td><td>The music app needs media controls (most do: Spotify, Media Player, browsers). Click play in it once, then try again.</td></tr>
   <tr><td>Something else</td><td>Right-click the JZ icon &rarr; Help &rarr; <b>Report a problem…</b> (also in Open controls &rarr; Help). With your OK it turns on <b>Debug mode</b> and makes a zip file with the log for the developer: no audio, nothing private. Best right after the problem happens.</td></tr>
 </table>
 
