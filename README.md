@@ -30,10 +30,12 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
 
 ## In short
 
-**JZ SyncCast** is a free Windows app that plays your PC's sound on **Sonos speakers** over Wi-Fi, with one click from the tray. Its free **Edge / Chrome extension** keeps **YouTube** in sync with the picture (Sonos lip sync, no audio delay).
+**JZ SyncCast** is a free Windows app that plays your PC's sound on **Sonos speakers** over Wi-Fi, with one click from the tray. Its free **Edge / Chrome extension** keeps **YouTube** in sync with the picture (Sonos lip sync, no audio delay), and turns the **Sonos app on your phone into a YouTube remote**.
 
 - **Stream PC audio to Sonos** (Windows 10 and 11): everything Windows plays, in full audio quality, with the PC itself going quiet. Nothing extra to install.
-- **YouTube on Sonos from your PC**, with the sound exactly on the picture. Next/Previous in the Sonos app skip YouTube videos.
+- **Your Sonos app is a YouTube remote**: from your phone, volume, pause and play, next or previous video, without touching the PC.
+- **YouTube on Sonos from your PC**, with the sound exactly on the picture.
+- **Cast one app only**: just Spotify (or any app), not your notifications. **Check my setup** says in plain words what to fix.
 - **Fix Sonos audio delay** when watching videos: see [How to fix Sonos audio delay](https://jimnet2005.github.io/jzsynccast/fix-sonos-audio-delay.html).
 - **Free**: every feature. No ads, no account, no tracking. Windows 10 (version 2004) or Windows 11, 64-bit; Sonos speakers on the same home network; Edge or Chrome for YouTube lip sync. Not for Mac, iPhone or Android.
 - **Get it:** [Microsoft Store](https://apps.microsoft.com/detail/9NBHSM53CBJ8) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ojibkdfeocjgbphlnkpiphlbcjddkdhm) · [Chrome Web Store](https://chromewebstore.google.com/detail/clmcelepehahmeenmjldfcmldolcbmnb)
@@ -45,14 +47,16 @@ Everything your Windows PC plays, on your Sonos speakers over Wi-Fi. And YouTube
 
 | | |
 |---|---|
+| 📱 **Your Sonos app is a YouTube remote** | Cast a YouTube tab, then control it from the Sonos app on your phone: volume, pause and play, next or previous video through a playlist. |
 | 🎬 **Perfect lip sync for YouTube** | Watch on your screen, listen on Sonos, with the sound matched to the picture. Auto-sync keeps it locked through ads, pauses and seeks, thanks to our secret recipe. ☕ |
 | 🖥️ **Your whole PC, one click** | Left-click the tray icon and everything Windows plays comes out of your Sonos: any player, browser, game or call. |
+| 🎯 **Or just one app** | Cast just Spotify (or any app), so notifications and other sounds stay off your speakers. |
 | 🔇 **Silent casting, nothing to install** | Your PC goes quiet while Sonos plays. No echo, no extra audio drivers. |
 | 💎 **100% of your audio quality** | Lossless by default, plus lossless-lighter (FLAC) and a data saver for weak Wi-Fi. |
 | 🎚️ **Sound your way** | Flat, Bass boost, Dialogue and Night presets, Bass/Treble, Loudness and ✨ Smart EQ. |
-| 🔊 **Feels native to Sonos** | Title and artwork in the Sonos app; pause, play and skip to the next or previous YouTube video from the Sonos app; your Sonos resumes what it was playing when you stop. |
+| 🔊 **Feels native to Sonos** | Title and artwork in the Sonos app; Next, Previous and Pause work for Spotify and other music apps too; your Sonos resumes what it was playing when you stop. |
 | 🔄 **Never stuck** | After a router restart, sleep or a Wi-Fi change it finds your speakers again and carries on by itself. |
-| 🚀 **Ready when you are** | Starts with Windows, waits quietly in the tray, and sets up its network permission for you. |
+| 🚀 **Ready when you are** | Starts with Windows, waits quietly in the tray, and sets up its network permission for you. **Check my setup** says in plain words what to fix. |
 | 🔒 **Private and local** | Sound goes straight to your speakers over your home network. No account, no ads, no analytics. |
 | ❤️ **Free. Really.** | If it earns its place, you can buy me a coffee. If not, I'll leave you alone. 😇 |
 
